@@ -1,0 +1,166 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: verdana;
+}
+
+header{
+	background:url("../img/cabecera.jpeg"),pink;
+	background-size: cover;
+	width: 100%;
+	height: 100vh;
+}
+.contenedor{
+	width: 80%;
+	margin: 0 auto;
+}
+header menu{
+	background: rgba(35, 35, 37, 0.5);
+	color: white;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	padding: 10px 25px;
+}
+header nav a{
+	color: gray;
+	text-decoration: none;
+	display: inline-block;
+	margin:15px;
+	border: 1px solid transparent;
+	padding: 5px 10px;
+
+
+
+}
+header nav a:hover{
+	color: white;
+	border: 1px solid white;
+	transition: 0.5s;
+}
+/*main*/
+main .acerca{
+	background: #e8f1f8;
+	padding: 20px;
+	text-align: center;
+
+}
+
+footer a{
+	display: inline-block;
+	margin: 15px;
+	color: #eee;
+	font-size: 25px;
+}
+footer a:hover{
+	color: white;
+}
+
+main .acerca .foto{
+	width: 150px;
+	height: 150px;
+	background:lightcoral;
+	margin: 10px auto;
+
+
+}
+
+main .acerca .foto img{
+	width: 100%;
+}
+
+
+main .acerca .texto h2{
+	margin-bottom: 10px;
+}
+/*galeria*/
+.portafolio{
+	text-align: center;
+	padding: 15px;
+}
+.portafolio .imagen{
+	width: 300px;
+	height: 300px;
+	background: black;
+	margin: 10px;
+}
+
+.portafolio .galeria{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+.portafolio .imagen img{
+	width: 100%;
+	height: 100%;
+	opacity: 0.5;
+}
+.portafolio .imagen img :hover{
+	opacity: 1.0;
+}
+
+
+
+
+/*formulario*/
+
+.conctacto{
+	padding: 15px;
+
+}
+.conctacto h2{
+	text-align: center;
+}
+main .conctacto .nombre, .correo, textarea{
+	padding: 10px;
+	border: none;
+	outline: none;
+	border-bottom: 2px solid #eee;
+}
+
+main .conctacto .nombre, .correo{
+	width: 47%;
+	margin: 10px;
+}
+
+main .conctacto textarea{
+	width: 100%;
+	max-width: 100%;
+
+
+	min-height:150px ;
+	max-height:350px;
+}
+
+main .conctacto .boton{
+	background: lightpink;
+	padding: 5px 15px;
+	border: none;
+	color: white;
+
+}
+form{
+	display:flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}
+main .conctacto .nombre:focus,
+main .conctacto .correo:focus,
+main .conctacto textarea:focus{
+	border-bottom:2px solid hotpink ;
+	transition: 1s;
+
+}
+
+footer{
+	background: #323232;
+	color: white;
+	padding: 20px;
+	border: none;
+	color: white;
+	margin: 15px;
+}
